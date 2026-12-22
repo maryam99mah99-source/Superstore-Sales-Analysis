@@ -35,3 +35,17 @@ To transform raw sales data into meaningful business insights and support data-d
 
 ## Author
 Data Analysis Graduation Project
+---
+
+## Dashboard Preview
+### 1. Sales Overview
+![Sales Overview](01-Sales-Overview.png)
+
+### 2. Time Analysis
+![Time Analysis](02-Time-Analysis.png)
+
+### 3. Product Performance
+![Product Performance](03-Product-Performance.png)
+
+### 4. Returns Analysis
+![Returns Analysis](04-Returns-Analysis.png)
