@@ -49,11 +49,15 @@ Data Analysis Graduation Project
 
 ## Key Skills Demonstrated
 
+## Key Skills Demonstrated
+
+
+
 - Data Cleaning and Preparation
 - SQL Queries and Data Analysis
 - Data Visualization using Power BI
 - KPI Calculation
 - Business Performance Analysis
-- Dashboard Design and Reporting###
+- Dashboard Design and Reporting
 -  4. Returns Analysis
 ![Returns Analysis](-%2004-Returns-Analysis.png.jpg)
