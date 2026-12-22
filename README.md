@@ -43,7 +43,7 @@ Data Analysis Graduation Project
 ### 2. Time Analysis
 ![Time Analysis](-%2002-Time-Analysis.png.jpg)
 ### 3. Product Performance
-![Product Performance](03-Product-Performance.png)
+![Product Performance](-%2003-Product-Performance.png.jpg)
 
 ### 4. Returns Analysis
-![Returns Analysis](04-Returns-Analysis.png)
+![Returns Analysis](-%2004-Returns-Analysis.png.jpg)
