@@ -41,8 +41,7 @@ Data Analysis Graduation Project
 ### 1. Sales Overview
 ![Sales Overview](-%2001-Sales-Overview.png.jpg)
 ### 2. Time Analysis
-![Time Analysis](02-Time-Analysis.png)
-
+![Time Analysis](-%2002-Time-Analysis.png.jpg)
 ### 3. Product Performance
 ![Product Performance](03-Product-Performance.png)
 
