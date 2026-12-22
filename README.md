@@ -39,8 +39,7 @@ Data Analysis Graduation Project
 
 ## Dashboard Preview
 ### 1. Sales Overview
-![Sales Overview](01-Sales-Overview.png)
-
+![Sales Overview](-%2001-Sales-Overview.png.jpg)
 ### 2. Time Analysis
 ![Time Analysis](02-Time-Analysis.png)
 
